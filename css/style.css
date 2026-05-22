@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+body .page-1 {
+  width: 100%;
+  height: 732px;
+  background-image: url("../img/Group 14.png");
+  background-size: cover;
+}
+body .page-1 .container {
+  width: 70%;
+  height: 470px;
+  margin: 50px 0 0;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 137px;
+}
+body .page-1 .container header {
+  font-family: "Source Sans 3", sans-serif;
+  width: 100%;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body .page-1 .container header .logo-link {
+  font-size: 24px;
+  letter-spacing: 10%;
+  line-height: 30px;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+body .page-1 .container header .header-link {
+  display: flex;
+  align-items: center;
+  gap: 39px;
+}
+body .page-1 .container header .header-link a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.6);
+}
+body .page-1 .container header .btn-CTA {
+  width: 126px;
+  height: 43px;
+  border-radius: 100px;
+  border: 1px solid #FCE72D;
+  background: none;
+  color: #FCE72D;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 18px;
+}
+body .page-1 .container .hero-page {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 57px;
+}
+body .page-1 .container .hero-page .text-hero {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+}
+body .page-1 .container .hero-page .text-hero h1 {
+  font-family: "IBM Plex Mono", sans-serif;
+  color: #FFFFFF;
+  font-weight: 500;
+  line-height: 54px;
+}
+body .page-1 .container .hero-page .text-hero p {
+  width: 48%;
+  font-family: "Source Sans 3", sans-serif;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 30px;
+}
+body .page-1 .container .hero-page .btn-CTA-2 {
+  width: 168px;
+  height: 52px;
+  border-radius: 100px;
+  border: 1px solid #FCE72D;
+  background-color: #FCE72D;
+  color: #000000;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+body main {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+body main .page-description {
+  margin: 132px auto 132px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 54px;
+}
+body main .page-description .page-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+body main .page-description .page-head h2 {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 500;
+}
+body main .page-description .page-head p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 16px;
+  color: #808080;
+}
+body main .page-description article {
+  display: flex;
+  gap: 76px;
+  align-items: center;
+}
+body main .page-description article p {
+  width: 433px;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 16px;
+  line-height: 30px;
+}
+body main .page-skills {
+  width: 100%;
+  height: 812px;
+  background-color: #F7F7FB;
+}
+body main .page-skills .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 83px;
+  margin-top: 122px;
+}
+body main .page-skills .container .page-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+body main .page-skills .container .page-head h2 {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 500;
+}
+body main .page-skills .container .page-head p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 16px;
+  color: #808080;
+}
+body main .page-skills .container .tabl-article {
+  display: grid;
+  grid-template-columns: 310px 310px 310px;
+  grid-template-rows: 100px 100px 100px;
+  gap: 30px;
+}
+body main .page-skills .container .tabl-article article {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.0980392157);
+  border-radius: 6px;
+}
+body main .page-skills .container .tabl-article article img {
+  padding-left: 23px;
+}
+body main .page-skills .container .tabl-article article .head-article {
+  display: flex;
+  align-items: start;
+  gap: 3px;
+  flex-direction: column;
+}
+body main .page-skills .container .tabl-article article .head-article h3 {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+body main .page-skills .container .tabl-article article .head-article p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 14px;
+  color: #A3A3A3;
+}
+body main .page-projects {
+  width: 100%;
+}
+body main .page-projects .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 83px;
+  margin-top: 135px;
+}
+body main .page-projects .container .page-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+body main .page-projects .container .page-head h2 {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 500;
+}
+body main .page-projects .container .page-head p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 16px;
+  color: #808080;
+}
+body main .page-projects .container .tabl-article {
+  display: grid;
+  grid-template-columns: 475px 475px;
+  grid-template-rows: 440px 440px;
+  row-gap: 60px;
+  -moz-column-gap: 39px;
+       column-gap: 39px;
+}
+body main .page-projects .container .tabl-article article {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+body main .page-projects .container .tabl-article article .head-article {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-direction: column;
+}
+body main .page-projects .container .tabl-article article .head-article h3 {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+body main .page-projects .container .tabl-article article .head-article p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 18px;
+  color: #808080;
+}
+body main .form {
+  width: 67%;
+  height: 510px;
+  background-color: #F7F7FB;
+  margin-top: 170px;
+}
+body main .form .container {
+  position: relative;
+  padding: 58px 0 0 74px;
+  width: 950px;
+  height: 418px;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 226px;
+}
+body main .form .container .head-form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 42px;
+}
+body main .form .container .head-form .text-head {
+  width: 259px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+body main .form .container .head-form .text-head h2 {
+  font-size: 24px;
+  line-height: 31px;
+  font-family: "IBM Plex Mono", sans-serif;
+}
+body main .form .container .head-form .text-head p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 18px;
+  color: #808080;
+}
+body main .form .container .head-form .info-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 35px;
+}
+body main .form .container .head-form .info-contact .block-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 21px;
+}
+body main .form .container .head-form .info-contact .block-info .content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+body main .form .container .head-form .info-contact .block-info .content #head-content {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+body main .form .container .head-form .info-contact .block-info .content p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+body main .form .container hr {
+  width: 1px;
+  height: 512px;
+  border: 1px solid #E8E8FB;
+  position: absolute;
+  top: 0;
+  left: 500px;
+}
+body main .form .container form {
+  width: 374px;
+  display: flex;
+  align-items: end;
+  flex-direction: column;
+  gap: 16px;
+}
+body main .form .container form .inputs-block {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+body main .form .container form .inputs-block input {
+  width: 100%;
+  height: 41px;
+  border: 1px solid #BFBFE3;
+  padding-left: 10px;
+  background: none;
+}
+body main .form .container form .inputs-block textarea {
+  width: 100%;
+  border: 1px solid #BFBFE3;
+  padding: 10px;
+  background: none;
+}
+body main .form .container form .inputs-block .inputs-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+body main .form .container form p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+body main .form .container form .input-btn {
+  padding: 9px 36px;
+  background-color: #000000;
+  border: none;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+body .footer {
+  font-family: "Source Sans 3", sans-serif;
+  color: #808080;
+  margin: 33px auto 33px;
+  letter-spacing: 5%;
+}/*# sourceMappingURL=style.css.map */
